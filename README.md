@@ -426,7 +426,7 @@ copies or substantial portions of the Software.
 Dosen & Peneliti — Program Studi Ilmu Komputer  
 FASILKOMTI, Universitas Sumatera Utara
 
-[![Email](https://img.shields.io/badge/Email-fauzan@usu.ac.id-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:fauzan@usu.ac.id)
+[![Email](https://img.shields.io/badge/Email-fauzan.nurahmadi@usu.ac.id-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:fauzan.nurahmadi@usu.ac.id)
 [![NIDN](https://img.shields.io/badge/NIDN-0012078901-1E3A5F?style=flat-square)](https://pddikti.kemdikbud.go.id)
 
 ---
